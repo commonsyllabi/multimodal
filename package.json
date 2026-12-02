@@ -110,7 +110,7 @@
     "set-value": "^2.0.1",
     "socket.io-parser": "^4.2.7",
     "sockjs": "0.3.20",
-    "tar": "7.5.21",
+    "tar": "8.0.2",
     "url-loader": "^2.1.0",
     "utf-8-validate": "^5.0.9",
     "vue": "^2.6.10",
