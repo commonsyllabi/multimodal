@@ -118,7 +118,7 @@
     "vue-style-loader": "^4.1.2",
     "webpack-cli": "3.3.11",
     "webpack-dev-server": "3.1.11",
-    "websocket-driver": "^0.7.5",
+    "websocket-driver": "^0.8.2",
     "yargs-parser": "5.0.1"
   }
 }
